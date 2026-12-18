@@ -2,7 +2,6 @@
 
 export(Cor)
 export(StatHelper)
-import(broom)
 import(dplyr)
 import(ggplot2)
 import(ggpubr)
@@ -11,6 +10,8 @@ import(varhandle)
 importFrom(RVAideMemoire,cochran.qtest)
 importFrom(car,leveneTest)
 importFrom(cli,cli_alert_warning)
-importFrom(crayon,bold)
-importFrom(crayon,red)
-importFrom(crayon,underline)
+importFrom(crayon,
+  bold,
+  red,
+  underline
+)
